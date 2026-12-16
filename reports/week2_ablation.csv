@@ -1,0 +1,4 @@
+model,pr_auc,recall_at_90_precision
+A. raw features,0.5921,0.3037
+B. + time/amount features,0.5968,0.3028
+C. + behavior features,0.5926,0.3116

@@ -1,0 +1,11 @@
+Flag cutoff: 7.8%
+Typical payment (all averages): 0.4%
+
+ K   safe-looking   suspicious
+  5         0.1%        60.7%
+ 10         0.1%        74.3%
+ 25         0.0%        87.0%
+ 50         0.1%        89.6%
+100         0.1%        91.3%
+
+Chosen K = 5

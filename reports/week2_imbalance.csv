@@ -1,0 +1,4 @@
+model,pr_auc,recall_at_90_precision
+no handling,0.5926,0.3116
+scale_pos_weight,0.5625,0.2587
+undersample negatives 10:1,0.5833,0.2982

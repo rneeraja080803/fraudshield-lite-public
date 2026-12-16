@@ -1,0 +1,4 @@
+strategy,frauds_caught,frauds_total,false_alarms,total_cost_$,saved_vs_approve_all_%
+Approve everything,0,3083,0,469609,0.0
+Default cutoff 0.50,997,3083,260,370603,21.1
+Tuned cutoff 0.078,1883,3083,3520,275251,41.4

@@ -1,0 +1,4 @@
+false_alarm_cost_$,best_cutoff,frauds_caught,false_alarms,share_of_transactions_flagged_%,saved_vs_approve_all_%
+5,0.024,2466,13190,17.7,66.6
+25,0.078,1883,3520,6.1,41.4
+100,0.318,1212,581,2.0,18.5
